@@ -1,0 +1,36 @@
+---
+import Page from '../layouts/Page.astro';
+import { site } from '../site';
+---
+<Page title="Terms" description="The terms for using this website and the Scone of Truth uploader.">
+  <div class="prose">
+    <h1>Terms</h1>
+    <p class="note">Last updated {site.updated}</p>
+    <p class="lede">Read, watch, link and share. Please don't repost the book or the art as yours.</p>
+
+    <h2>This website</h2>
+    <p>
+      The site is free to use. We try to keep it correct and online, but we provide it as it is, without a guarantee. We
+      aren't responsible for other sites we link to.
+    </p>
+    <h2>The story, videos and art</h2>
+    <p>
+      They belong to the people who made them. You're welcome to link to them, quote a short passage or share a picture with
+      credit and a link. Ask before you republish chapters, re-upload videos or sell anything made from them.
+    </p>
+    <p>Dungeons &amp; Dragons belongs to Wizards of the Coast. This is an unofficial project, and they haven't endorsed it.</p>
+
+    <h2>Scone of Truth uploader</h2>
+    <p>
+      This is a private tool for managing YouTube channels Dan runs. It isn't offered to the public, and there is nothing to
+      sign up for. It uses YouTube API Services, so its use is also covered by the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The <a href="/privacy">privacy policy</a>
+      explains what it can access.
+    </p>
+    <h2>Changes and questions</h2>
+    <p>
+      If these terms change, we'll update this page and the date at the top. Questions go to
+      <a href={`mailto:${site.email}`}>{site.email}</a>.
+    </p>
+  </div>
+</Page>

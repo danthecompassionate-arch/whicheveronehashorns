@@ -1,0 +1,56 @@
+---
+import { Image } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import { links } from '../site';
+import rosa from '../assets/rosa.webp';
+import vaclav from '../assets/vaclav.webp';
+import loki from '../assets/loki.webp';
+import winter from '../assets/winter.webp';
+import feniks from '../assets/feniks.webp';
+
+const cast = [
+  { name: 'Rosa', role: 'Paladin. The aunt.', img: rosa, alt: 'Rosa, tall and broad, in chainmail and a purple cloak with a sword and shield', text: [
+    "Six foot one before you count the horns. She started this family with Lydia, the woman she calls her sister, and its first rule is theirs: family comes first.",
+    "She carries a sword. The look she gives you before she draws it is worse. Outside the family she can talk almost anyone into almost anything by standing near them. Inside it, she says everything three times and worries.",
+  ] },
+  { name: 'Vaclav', role: 'Warlock. The uncle with a plan.', img: vaclav, alt: 'Vaclav, scruffy and bearded, in worn leather with a heavy book strapped at his side', text: [
+    "Vaclav is in his fifties and has failed at more honest trades than most people try. A surprising number of them involved noodles.",
+    "He has a book of dark magic, an ex-wife he isn't over, and total confidence that he was born for better things. The trouble starts when the world begins to agree with him.",
+  ] },
+  { name: 'Loki', role: 'Bard. The uncle who knows a guy.', img: loki, alt: 'Loki, lean with a neat moustache, in a long coat with a lyre and a rapier', text: [
+    "If something in the city goes missing quietly, Loki probably arranged it. If it turns up again, he arranged that too.",
+    "He's charming, hard to rattle and very bad at admitting he was wrong. He fixes everybody's problems and tells nobody what it cost. When Loki says it's a good number, ask what the number was.",
+  ] },
+  { name: 'Winter', role: 'Ranger. Basically a dragon.', img: winter, alt: 'Winter, a wiry teenager in a green cloak holding a book with a dragon on the cover, beside a small white dragon', text: [
+    "Winter is seventeen. He owns a 371-page children's book about a dragon named Snowfall, and he runs his life by it.",
+    "He takes everything literally and reports the weather and the end of the world in the same voice, so nobody checks twice when he says something is wrong. They should.",
+  ] },
+  { name: 'Feniks', role: 'Druid. Twelve.', img: feniks, alt: 'Feniks, a small red-haired boy with a staff, with the fire spirit Sparks hugging his shoulders', text: [
+    "Pronounced like the bird. Feniks is the youngest, the kindest and the most likely to ask the question everybody else was avoiding.",
+    "He also talks to his brother, Sparks. Nobody else in the family has ever seen Sparks, and they've been polite about it. Then one night Feniks gets scared enough.",
+  ] },
+];
+---
+<Page title="The cast" description="Meet the Hope Family: Rosa, Vaclav, Loki, Winter and Feniks. No spoilers past the first few chapters.">
+  <div class="prose">
+    <h1>The Hope Family</h1>
+    <p class="lede">
+      Tieflings have horns, tails and a bad reputation. These five found each other in a caravan outside the city of Star
+      Lake. "Aunt," "uncle" and "cousin" are titles they picked.
+    </p>
+    <p class="note">This page only covers who they are when the book begins.</p>
+  </div>
+  {cast.map((c) => (
+    <section class="person">
+      <Image src={c.img} alt={c.alt} />
+      <div>
+        <h2>{c.name}</h2>
+        <p class="role">{c.role}</p>
+        {c.text.map((t) => <p>{t}</p>)}
+      </div>
+    </section>
+  ))}
+  <div class="prose">
+    <p class="lede"><a href={links.chapter1}>Meet them properly in Chapter 1</a></p>
+  </div>
+</Page>

@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import { site, links } from '../site';
+import spooky from '../assets/spooky.webp';
+---
+<Page title="How we make it" description="How a home D&D game becomes a novel and a YouTube channel, including exactly where we use AI.">
+  <div class="prose">
+    <h1>How we make it</h1>
+    <p class="lede">
+      Six friends play D&amp;D on Sunday mornings. Nobody plans the story. The book and the videos both come from what
+      happened at the table.
+    </p>
+    <Image class="scene" src={spooky} alt="The family dressing up their camp to look haunted, with Rosa in a witch's hat" widths={[600, 1100]} sizes="(min-width: 42rem) 40rem, 100vw" />
+
+    <h2>1. We play</h2>
+    <p>
+      Dan runs the game and built the world. Five players make the choices, and the dice have opinions. We've been at this
+      campaign for more than two years and forty sessions.
+    </p>
+    <h2>2. We record it</h2>
+    <p>
+      Software turns each recording into a written transcript with everyone's lines labelled. Then we write a log of what
+      happened, so we can find the scene with the hams again a year later.
+    </p>
+    <h2>3. It becomes a book</h2>
+    <p>
+      Dan uses an AI model, Claude, to turn the transcripts into draft chapters. {site.novelist}, who plays Winter, edits
+      every chapter by hand before it goes up: cutting, rewriting and fixing what the draft got wrong about his own family.
+    </p>
+    <h2>4. It becomes videos</h2>
+    <p>
+      A session runs four or five hours, and some of that is people looking for a pencil. We cut it down three ways: the
+      play behind one chapter, a whole session with the table talk removed, and Shorts.
+    </p>
+    <h2>5. It goes online</h2>
+    <p>
+      Chapters go to <a href={links.novel}>Royal Road</a>. Videos go to <a href={links.channel}>YouTube</a> through a small
+      upload tool Dan built with Claude.
+    </p>
+
+    <h2>Where the AI is, and where it isn't</h2>
+    <p><strong>AI helps with</strong> the transcripts, the session logs, the first drafts of chapters, picking and cutting video, the character art and thumbnails, and building this site.</p>
+    <p><strong>People do</strong> the playing. The choices, the jokes and the terrible plans came from six people at a table. {site.novelist} has the last word on every chapter.</p>
+    <p>
+      The book reshapes scenes and fills gaps, so it isn't word for word. If you want to know what was really said,
+      <a href={links.playCuts}>watch the session</a>.
+    </p>
+    <p>Some readers don't want AI anywhere near a novel. That's fair, and it's why we'd rather tell you here than have you guess.</p>
+  </div>
+</Page>

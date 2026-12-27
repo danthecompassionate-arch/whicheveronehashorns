@@ -1,0 +1,65 @@
+---
+import Page from '../layouts/Page.astro';
+import { site } from '../site';
+---
+<Page title="Privacy policy" description="What this website and the Scone of Truth uploader can see, keep and share.">
+  <div class="prose">
+    <h1>Privacy policy</h1>
+    <p class="note">Last updated {site.updated}</p>
+    <p class="lede">This site doesn't ask for your information. Our upload tool only works with YouTube channels Dan runs.</p>
+
+    <h2>This website</h2>
+    <p>
+      There are no accounts, forms, ads or analytics here, and we don't set cookies. Cloudflare hosts the site and handles
+      ordinary technical information, such as your IP address and browser type, to deliver pages and block attacks. See
+      <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.
+    </p>
+    <p>Links to YouTube and Royal Road take you to those sites, which have their own policies.</p>
+    <p>If you email us, we'll have your address and whatever you wrote. We use it to reply.</p>
+
+    <h2>Scone of Truth uploader</h2>
+    <p>
+      Scone of Truth uploader is a private tool that runs on Dan's computer and uses YouTube API Services. Dan is its only
+      user. Visitors to this site and viewers of our videos never sign in to it.
+    </p>
+    <h3>What it can access</h3>
+    <p>With Dan's permission, given on Google's sign-in screen, it can:</p>
+    <ul>
+      <li>upload videos to his channels</li>
+      <li>manage those channels' videos (including editing or deleting them), titles, descriptions, thumbnails, playlists and captions</li>
+      <li>read those channels' YouTube Analytics reports, such as views, watch time and traffic sources</li>
+    </ul>
+    <p>Google's permission also covers comments on the channels. The tool doesn't collect them. Analytics reports are totals and don't identify viewers.</p>
+    <h3>What it does with the data</h3>
+    <p>It uses the data to publish our videos, check that they went to the right channel, and see how they're doing. It doesn't use it for ads.</p>
+    <h3>What it keeps</h3>
+    <p>
+      The Google sign-in token is stored in the Windows credential store on Dan's computer. Video links and viewing
+      statistics may be saved in our project notes, which the people working on this project can read.
+    </p>
+    <h3>Who else sees it</h3>
+    <p>
+      We don't sell the data. Dan runs the tool with the help of an AI assistant, Claude, made by Anthropic, so the tool's
+      output (such as video titles, links and viewing statistics) can pass through Anthropic's service. The sign-in token isn't
+      part of that output.
+    </p>
+    <p>
+      The tool's use and transfer of information received from Google APIs follows the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. Google's own handling of data is covered by the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+    </p>
+    <h3>Turning it off</h3>
+    <p>
+      Access can be removed at any time from
+      <a href="https://myaccount.google.com/connections">Google Account connections</a>. The saved token stops working, and
+      can then be deleted from the computer.
+    </p>
+
+    <h2>Questions and changes</h2>
+    <p>
+      Email <a href={`mailto:${site.email}`}>{site.email}</a> to ask a question or have an email you sent us deleted. If
+      this policy changes, we'll update this page and the date at the top.
+    </p>
+  </div>
+</Page>

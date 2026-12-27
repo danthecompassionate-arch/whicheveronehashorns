@@ -1,0 +1,17 @@
+{
+  "name": "whicheveronehashorns",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource/im-fell-english": "^6.0.0",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

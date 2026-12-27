@@ -1,0 +1,76 @@
+---
+import { Image } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import { site, links } from '../site';
+import caravan from '../assets/caravan.webp';
+import cover from '../assets/cover.webp';
+import family from '../assets/family.webp';
+import hell from '../assets/hell.webp';
+---
+<Page description="Five tieflings, one found family, and far more power than they should have. A home D&D campaign you can watch, and the free web novel it became.">
+  <div class="hero">
+    <Image src={caravan} alt="The Hope Family around a campfire between their wagons at sunset, with a black spire on the horizon" widths={[800, 1400, 2000]} sizes="100vw" loading="eager" />
+    <div>
+      <h1>Whichever One Has Horns</h1>
+      <p class="lede">
+        Five tieflings live in a caravan with no property rights. They steal some flour. Things get out of hand, and one
+        of them ends up king.
+      </p>
+      <p>It happened at our D&amp;D table. Now it's a novel you can read for free.</p>
+      <p class="actions">
+        <a class="button" href={links.chapter1}>Read Chapter 1</a>
+        <a class="button plain" href={links.chapterVideo1}>Watch Chapter 1</a>
+      </p>
+    </div>
+  </div>
+
+  <section class="split">
+    <Image class="cover" src={cover} alt="Cover of Whichever One Has Horns: the family on a jungle ridge above a harbor city" widths={[400, 700]} sizes="20rem" />
+    <div>
+      <h2>Read the book</h2>
+      <blockquote>
+        “Dragons don’t run. I just walk very fast sometimes.”
+        <footer>Winter, Chapter One</footer>
+      </blockquote>
+      <p>
+        The story opens in a storm cellar in the rain. A seventeen-year-old has a lockpick in his teeth and is explaining
+        dragons to his family, who would like him to check for traps.
+      </p>
+      <p>It's found-family fantasy, funny until it isn't. New chapters go up on Royal Road, free, with no account needed.</p>
+      <p><a href={links.novel}>See every chapter on Royal Road</a></p>
+    </div>
+  </section>
+
+  <section class="split">
+    <div>
+      <h2>Watch it happen</h2>
+      <p>We record our games, so you can see where each chapter came from. Pick how much time you have:</p>
+      <p><a href={links.shorts}><strong>A minute.</strong></a> Shorts: one good moment each.</p>
+      <p><a href={links.chapterVideos}><strong>An episode.</strong></a> Chapter videos: the real play behind each chapter of the book.</p>
+      <p><a href={links.playCuts}><strong>An afternoon.</strong></a> Play cuts: whole sessions without the mic trouble, rules lookups and snack breaks.</p>
+      <p class="note">New here? Start with <a href={links.playCut1}>Session 2, "The Baron Thinks We're Sorcerers."</a> Nobody recorded Session 1.</p>
+    </div>
+    <Image class="scene" src={hell} alt="Winter sits up in a strange bed in a red-lit stone room while the rest of the family panics around him" widths={[600, 1100]} sizes="(min-width: 46rem) 32rem, 100vw" />
+  </section>
+
+  <section>
+    <h2>Meet the Hope Family</h2>
+    <p>None of them are related. Don't tell them that.</p>
+    <a href="/cast"><Image class="figures" src={family} alt="Rosa, Loki, Winter, Vaclav, Feniks and the fire spirit Sparks standing in a row" widths={[700, 1536]} sizes="(min-width: 66rem) 64rem, 100vw" /></a>
+    <p><a href="/cast">Who's who</a></p>
+  </section>
+
+  <div class="prose">
+    <h2>Why is the channel called the Scone of Truth?</h2>
+    <p>
+      Dan, our dungeon master, once cast a cone of cold that turned its head to hit the whole party. A cone can't do that.
+      So it wasn't a cone. It was a scone.
+    </p>
+    <h2>Scone of Truth uploader</h2>
+    <p>
+      This site is also the home page for a small tool called Scone of Truth uploader. Dan uses it to put our videos on
+      YouTube with their titles, captions, thumbnails and playlists, and to read the view counts for channels he runs. It
+      isn't offered to the public. The <a href="/privacy">privacy policy</a> says what it can see.
+    </p>
+  </div>
+</Page>
