@@ -21,17 +21,20 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.1; te
 h1 { font-size: clamp(2.6rem, 8vw, 5rem); }
 h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); }
 h3 { font-size: 1.5rem; }
-p { margin: 0 0 1.1em; }
+p { margin: 0 0 1.1em; text-wrap: pretty; }
+li { text-wrap: pretty; }
+::selection { background: var(--red); color: var(--paper); }
 
-.skip { position: absolute; left: -999px; }
-.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: 0.5rem 1rem; z-index: 2; }
-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.6rem; padding: 0.6rem 1rem; }
+.skip { position: absolute; left: 1rem; top: 1rem; padding: 0.5rem 1rem; background: var(--paper); z-index: 2; transform: translateY(-300%); }
+.skip:focus { transform: none; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 clamp(0.75rem, 3.4vw, 1.6rem); padding: 0.6rem 0.75rem; font-size: clamp(0.94rem, 3.9vw, 1.125rem); }
 nav a { color: var(--ink); text-decoration: none; padding: 0.4rem 0; }
 nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
 
-section, .prose { max-width: 66rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+section, .prose { max-width: 66rem; margin: 0 auto; padding: clamp(2.5rem, 6vw, 4.5rem) 1.25rem; }
 .prose { max-width: 42rem; }
-.prose h2 { margin-top: 1.8em; }
+.prose h2 { margin-top: 1.5em; }
+.prose > h2:first-child { margin-top: 0; }
 .lede { font-size: 1.3rem; line-height: 1.5; }
 .note { color: var(--soft); font-size: 1rem; }
 
@@ -39,23 +42,32 @@ section, .prose { max-width: 66rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
 .hero div { max-width: 46rem; margin: -1rem auto 0; padding: 0 1.25rem 1.5rem; text-align: center; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
 .button { background: var(--red); color: #fff6e6; text-decoration: none; padding: 0.7rem 1.4rem; border: 2px solid var(--red); border-radius: 3px; }
+.button:hover { background: var(--ink); border-color: var(--ink); color: #fff6e6; }
 .button.plain { background: none; color: var(--red); }
+.button.plain:hover { background: var(--red); border-color: var(--red); color: #fff6e6; }
 
 .split { display: grid; gap: 2rem 3.5rem; align-items: center; }
-.cover { width: min(20rem, 80%); margin: 0 auto; box-shadow: 0 10px 30px #2c1c1255; }
+.cover { width: min(23rem, 85%); margin: 0 auto; box-shadow: 0 10px 30px #2c1c1255; }
 .scene { border: 1px solid var(--line); }
+
+/* The watch section: the night sky from the book's cover */
+.night { background: #1d1a26; color: #f3e2c6; }
+.night a { color: #ffb066; }
+.night .note { color: #cdb999; }
+.night .scene { border-color: #6b4a35; }
+.night :focus-visible { outline-color: #ffb066; }
 blockquote { margin: 0 0 1.2em; font: italic 1.6rem/1.35 var(--display); }
 blockquote footer { font: 1rem/1.5 Georgia, serif; border: 0; padding: 0.3rem 0 0; margin: 0; text-align: left; }
 .figures, .person img { mix-blend-mode: multiply; }
 
 .person { display: grid; gap: 0.5rem 3rem; align-items: center; border-top: 1px solid var(--line); }
-.person img { max-height: 30rem; width: auto; margin: 0 auto; }
+.person img { max-height: 38rem; width: auto; min-width: 0; margin: 0 auto; }
 .person h2 { margin-bottom: 0.1em; }
 .role { font: italic 1.25rem var(--display); color: var(--soft); }
 @media (min-width: 46rem) {
   .split { grid-template-columns: 1fr 1fr; }
-  .person { grid-template-columns: 19rem 1fr; }
-  .person:nth-of-type(even) { grid-template-columns: 1fr 19rem; }
+  .person { grid-template-columns: 24rem 1fr; }
+  .person:nth-of-type(even) { grid-template-columns: 1fr 24rem; }
   .person:nth-of-type(even) img { order: 2; }
 }
 

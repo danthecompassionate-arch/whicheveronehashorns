@@ -20,4 +20,3 @@
 ## Still open
 
 - Anything Ken wants changed: his credit, the pitch, the cast write-ups, the AI page.
-- The design pass with the `impeccable` skill, which Andy recommends.
