@@ -38,8 +38,10 @@ section, .prose { max-width: 66rem; margin: 0 auto; padding: clamp(2.5rem, 6vw, 
 .lede { font-size: 1.3rem; line-height: 1.5; }
 .note { color: var(--soft); font-size: 1rem; }
 
-.hero img { width: 100%; height: clamp(15rem, 44vw, 36rem); object-fit: cover; mask-image: linear-gradient(#000 72%, transparent); }
-.hero div { max-width: 46rem; margin: -1rem auto 0; padding: 0 1.25rem 1.5rem; text-align: center; }
+.hero img { width: 100%; height: clamp(15rem, min(44vw, 42svh), 36rem); object-fit: cover; object-position: 50% 62%; mask-image: linear-gradient(#000 72%, transparent); }
+.hero div { max-width: 64rem; margin: -1rem auto 0; padding: 0 1.25rem 1.5rem; text-align: center; }
+.hero h1 { margin-bottom: 0.3em; }
+.hero p { max-width: 43.5rem; margin-inline: auto; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
 .button { background: var(--red); color: #fff6e6; text-decoration: none; padding: 0.7rem 1.4rem; border: 2px solid var(--red); border-radius: 3px; }
 .button:hover { background: var(--ink); border-color: var(--ink); color: #fff6e6; }
