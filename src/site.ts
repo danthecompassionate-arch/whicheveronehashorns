@@ -3,7 +3,7 @@ export const site = {
   name: 'Whichever One Has Horns',
   novelist: 'Ken', // how Ken wants to be credited: waiting on his answer
   email: 'hello@whicheveronehashorns.com', // needs Cloudflare Email Routing before launch
-  updated: 'December 26, 2026', // date shown on the privacy and terms pages
+  updated: 'December 27, 2026', // date shown on the privacy and terms pages
 };
 
 const novel = 'https://www.royalroad.com/fiction/203540/whichever-one-has-horns';
