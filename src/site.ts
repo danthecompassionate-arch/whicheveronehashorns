@@ -16,4 +16,5 @@ export const links = {
   chapterVideos: 'https://www.youtube.com/playlist?list=PLACu_8Q7aYrk',
   playCut1: 'https://www.youtube.com/watch?v=L585H9L9zMU&list=PLQTmJS5serIM',
   playCuts: 'https://www.youtube.com/playlist?list=PLQTmJS5serIM',
+  kit: 'https://github.com/danthecompassionate-arch/campaign-to-novel',
 };
